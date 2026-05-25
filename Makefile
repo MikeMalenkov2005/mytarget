@@ -1,4 +1,4 @@
-obj-m += my_target.o
+obj-m += mytarget.o
 
 all:
 	make -C /lib/modules/$(shell uname -r)/build M=$(PWD) modules
