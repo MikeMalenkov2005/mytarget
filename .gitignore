@@ -1,0 +1,8 @@
+compile_flags.txt
+*.symvers
+*.order
+*.cmd
+*.mod
+*.mod.*
+*.ko
+*.o
